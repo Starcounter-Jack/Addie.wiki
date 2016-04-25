@@ -30,5 +30,5 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |CALL|vararg|Call a subroutine|
 |GOTO||Jump to an address|
 |RETURN|vararg|Return from a subroutine|
-|IF_TRUE_GOTO|Conditional jump|
-|IF_FALSE_GOTO|Conditional jump|
+|IF_TRUE_GOTO||Conditional jump|
+|IF_FALSE_GOTO||Conditional jump|
