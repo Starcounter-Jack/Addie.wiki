@@ -47,58 +47,27 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
   </tr>
   <tr>
     <td>OP</td>
-    <td>A</td> 
-    <td colspan=2>B2</td>
-    <td colspan=3>D3</td>
-    <td>G</td>
-  </tr>
-  <tr>
-    <td>OP</td>
-    <td colspan>A</td>
-    <td colspan=3>B3</td>
-    <td>E</td>
+    <td colspan=5>A5</td>
     <td>F</td>
     <td>G</td>
   </tr>
-
   <tr>
     <td>OP</td>
-    <td>A</td>
-    <td colspan=4>B4</td>
-    <td>F</td>
-    <td>G</td>
+    <td colspan=6>A6</td>
+    <td colspan>F</td>
   </tr>
-
   <tr>
     <td>OP</td>
-    <td>A</td>
-    <td>B</td>
-    <td colspan=3>C3</td>
-    <td>F</td>
-    <td>G</td>
+    <td colspan=7>A7</td>
   </tr>
 
-  <tr>
-    <td>OP</td>
-    <td>A</td>
-    <td>B</td>
-    <td colspan=4>C4</td>
-    <td>G</td>
-  </tr>
-
-  <tr>
-    <td>OP</td>
-    <td>A</td>
-    <td>B</td>
-    <td>C</td>
-    <td colspan=4>D4</td>
-  </tr>
+  
 
 
 
 </table>
 
-Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 24 or 32 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
+Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 24, 32, 40, 48 or 56 bit). However, the operands always amount to 56 bits. 
 
 ### The core instruction set
 
