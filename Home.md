@@ -42,13 +42,13 @@ Depending on the operation. The 16 vs 8 bit operands can be mixed. Such that an 
 
 As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The core set defines OP codes that makes Addie turing complete or that are very commonly used. The extended set can be viewed as an optimisation detail. There is no other reason for the core/extended distinction than to make the instruction set easier to learn.
 
-|OP Code|Description|
-|---|---|
-|MOVE|Move data between registers and memory|
-|CALL|Call a subroutine using a message and two arguments|
-|GOTO|Jump to an address|
-|RETURN|Return from a subroutine|
-|IF_TRUE_GOTO|Conditional jump|
-|IF_FALSE_GOTO|Conditional jump|
-|CLOSURIZE|Create a closure|
+|OP Code|Variants|Description|
+|---|--|---|
+|MOVE|r->r,r->a,a->a|Move data between registers and memory|
+|CALL|a few|Call a subroutine using a message and two arguments|
+|GOTO||Jump to an address|
+|RETURN||Return from a subroutine|
+|IF_TRUE_GOTO||Conditional jump|
+|IF_FALSE_GOTO||Conditional jump|
+|CLOSURIZE||Create a closure|
 
