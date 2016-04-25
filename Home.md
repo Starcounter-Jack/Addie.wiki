@@ -48,28 +48,23 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
   <tr>
     <td>OP</td>
     <td colspan=3>A3</td>
-    <td>D</td> 
-    <td>E</td> 
-    <td>F</td> 
+    <td colspan=3>D3</td> 
     <td>G</td> 
   </tr>
   <tr>
     <td>OP</td>
     <td colspan=4>A4</td>
-    <td>E</td>
-    <td>F</td>
-    <td>G</td>
+    <td colspan=3>E3</td>
   </tr>
   <tr>
     <td>OP</td>
     <td colspan=5>A5</td>
-    <td>F</td>
-    <td>G</td>
+    <td colspan=2>F2</td>
   </tr>
   <tr>
     <td>OP</td>
     <td colspan=6>A6</td>
-    <td colspan>F</td>
+    <td colspan>G</td>
   </tr>
   <tr>
     <td>OP</td>
