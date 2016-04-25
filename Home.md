@@ -47,7 +47,7 @@ Depending on the operation, the operands are of mixed numbers and sizes (16 vs 8
 
 ### The core instruction set
 
-As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The core set defines OP codes that makes Addie turing complete or that are very commonly used. The extended set can be viewed as an optimisation detail. There is no other reason for the core/extended distinction than to make the instruction set easier to learn. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic.
+As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic.
 
 |OP Code|Variants|Description|
 |---|---|---|
