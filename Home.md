@@ -79,8 +79,8 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP prefix|OP suffix|Description|
 |---|---|---|
-|MOVE|r⇒r,r⇒a,a⇒a|Move data between registers and memory|
-|LOAD|val⇒r|Load a value into a register|
+|MOVE|rr,ra,aa|Move data between registers and memory|
+|LOAD||Load a value into a register|
 |CALL|noarg,fixarg,vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |FIXED_CALL|noarg,fixarg,vararg|Call a fixed subroutine|
 |GOTO| |Jump to an address|
