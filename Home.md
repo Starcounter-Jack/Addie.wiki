@@ -103,7 +103,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 ### The extended instruction set
 
-To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation.
+To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation. Also, if data types are known, fixed operations can be performed.
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
@@ -111,6 +111,15 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |LOAD_LOAD|48_8<br>32_16<br>24_24|Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
+
+
+### Known type instruction set
+
+If data types are known, fixed operations can be performed.
+
+
+|OP prefix|OP suffix|Description|
+|---|---|----------|
 |FIXED_CALL|noarg<br>fixarg<br>vararg|Call a fixed subroutine. This can be done is there is a guarantee of a non polymorphic implementation|
 |IF_EQUAL_GOTO| |Conditional jump|
 |IF_NOT_EQUAL_GOTO| |Conditional jump|
