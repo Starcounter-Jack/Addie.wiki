@@ -4,7 +4,7 @@
 
 ### The basic Bytecode instruction
 
-Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand. The cost of having 64 bit instructions is offset by the fact that there are combinatory instructions for common operation pairs.
+Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand. The cost of having 64 bit instructions is offset by the fact that there are combinatory instructions for common operation pairs such as MOVE_MOVE and CALL_IF_TRUE_GOTO.
 
 <table>
   <tr>
