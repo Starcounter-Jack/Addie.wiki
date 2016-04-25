@@ -34,6 +34,13 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td colspan=2>D2</td>
     <td colspan=2>F2</td>
   </tr>
+  <tr>
+    <td>OP</td>
+    <td colspan=2>A2</td> 
+    <td colspan=2>C2</td>
+    <td colspan=2>E2</td>
+    <td colspan=2>G</td>
+  </tr>
 </table>
 
 Depending on the operation, the operands are of mixed numbers and sizes (16 vs 8 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
