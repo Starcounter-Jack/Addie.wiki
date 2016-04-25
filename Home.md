@@ -4,7 +4,7 @@
 
 ### The basic Bytecode instruction
 
-Bytecode instructions are fixed in size (32 bits). The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP code at hand.  
+Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP code at hand.  
 
 <table>
   <tr>
@@ -12,17 +12,28 @@ Bytecode instructions are fixed in size (32 bits). The OP code uses 8 bits. The 
     <th>8-15</td> 
     <th>16-23</td>
     <th>24-31</td> 
+    <th>32-39</td> 
+    <th>40-47</td> 
+    <th>48-55</td> 
+    <th>56-63</td> 
   </tr>
   <tr>
     <td>OP</td>
     <td>A</td> 
     <td>B</td>
     <td>C</td> 
+    <td>D</td> 
+    <td>E</td> 
+    <td>F</td> 
+    <td>G</td> 
   </tr>
   <tr>
-    <td>OP</td> 
-    <td>A</td> 
-    <td colspan="2">D</td>
+    <td>OP</td>
+    <td colspan=2>H</td> 
+    <td colspan=2>I</td>
+    <td>E</td> 
+    <td>F</td> 
+    <td>G</td> 
   </tr>
 </table>
 
@@ -33,7 +44,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |OP Code|Description|
 |---|---|
 |MOVE|Move data between registers and memory|
-|CALL|Call a subroutine|
+|CALL|Call a subroutine using a message and two arguments|
 |GOTO|Jump to an address|
 |RETURN|Return from a subroutine|
 |IF_TRUE_GOTO|Conditional jump|
