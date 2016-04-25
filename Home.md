@@ -75,9 +75,9 @@ Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 
 
 ### The core instruction set
 
-As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic.
+As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
 
-|OP Code|Variants|Description|
+|OP prefix|OP suffix|Description|
 |---|---|---|
 |MOVE|r⇒r,r⇒a,a⇒a|Move data between registers and memory|
 |LOAD|val⇒r|Load a value into a register|
@@ -93,7 +93,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation.
 
-|OP Code|Variants|Description|
+|OP prefix|OP suffix|Description|
 |---|---|---|
 |MOVE_MOVE|9 combos|Move data between registers and memory|
 |LOAD_LOAD||Load two values into two registers|
