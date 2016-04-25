@@ -88,7 +88,7 @@ Depending on the operation, the operands are of mixed numbers and sizes (4, 8, 1
 
 ### The core instruction set
 
-As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
+As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
