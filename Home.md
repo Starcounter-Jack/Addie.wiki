@@ -1,6 +1,6 @@
-## VM
+## The Addie VM
 
-
+Addie is an interpreted language for maximum portability. To be fast and efficient, we have chosen a register based virtual machine architecture.
 
 ### Our fixed size bytecode instruction
 
