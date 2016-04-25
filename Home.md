@@ -101,7 +101,7 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|MOVE_MOVE|rrrr<br>rrra<br>rrar<br>rraa<br>rara<br>arar|Move data between registers and memory. The register specifier occupies 1 byte each and the address occupies 32 bits|
+|MOVE_MOVE|rara<br>arar<br>rarr<br>arrr<br>rrrr|Move data between registers and memory.|
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
