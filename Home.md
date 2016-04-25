@@ -41,9 +41,16 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td colspan=2>D2</td>
     <td colspan=2>F2</td>
   </tr>
+  <tr>
+    <td>OP</td>
+    <td colspan=3>A3</td>
+    <td colspan=3>D3</td>
+    <td colspan=3>D2</td>
+    <td colspan>G</td>
+  </tr>
 </table>
 
-Depending on the operation, the operands are of mixed numbers and sizes (16 vs 8 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
+Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 24 or 32 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
 
 ### The core instruction set
 
@@ -71,6 +78,5 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
-
 
 
