@@ -60,3 +60,14 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |IF_FALSE_GOTO| |Conditional jump|
 |CLOSURIZE| |Create a closure|
 
+## The extended instruction set
+|OP Code|Variants|Description|
+|---|---|---|
+|MOVE_MOVE|9 combos|Move data between registers and memory|
+|LOAD_LOAD||Load a value into a register|
+|CALL_IF_TRUE_GOTO| |Conditional jump|
+|CALL_IF_FALSE_GOTO| |Conditional jump|
+|CLOSURIZE| |Create a closure|
+
+
+
