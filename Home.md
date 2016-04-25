@@ -19,28 +19,19 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
   </tr>
   <tr>
     <td>OP</td>
-    <td>Variant</td> 
     <td>A</td>
     <td>B</td> 
     <td>C</td> 
     <td>D</td> 
     <td>E</td> 
     <td>F</td> 
+    <td>G</td> 
   </tr>
   <tr>
     <td>OP</td>
-    <td>Variant</td> 
     <td colspan=2>A2</td>
     <td colspan=2>C2</td>
     <td colspan=2>E2</td>
-  </tr>
-  <tr>
-    <td>OP</td>
-    <td colspan>Variant</td> 
-    <td colspan>A</td>
-    <td colspan=2>B2</td>
-    <td colspan=2>D2</td>
-    <td colspan>F</td>
   </tr>
 </table>
 
