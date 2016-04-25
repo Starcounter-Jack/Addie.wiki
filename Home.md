@@ -78,7 +78,7 @@ Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 
 As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
 
 |OP prefix|OP suffix|Description|
-|---|---|---|
+|---|---|----------|
 |MOVE|rr,ra,aa|Move data between registers and memory|
 |LOAD||Load a value into a register|
 |CALL|noarg,fixarg,vararg|Call a subroutine (by polymorphic combination or message and arguments)|
@@ -94,8 +94,8 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation.
 
 |OP prefix|OP suffix|Description|
-|---|---|---|
-|MOVE_MOVE|rrrr rrra rraa rarr rara raaa aarr aara aaaa|Move data between registers and memory|
+|---|---|----------|
+|MOVE_MOVE|rrrr,rrra,rraa,rarr,rara,raaa,aarr,aara,aaaa|Move data between registers and memory|
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
