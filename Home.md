@@ -8,7 +8,10 @@ Bytecode instructions are fixed in size (64 bits). The cost of having 64 bit ins
 
 ### Registers
 
-There are 256 64 bit registers named r0 to r255. Memory addresses are compressed to 24 bits as heap allocations are aligned on 64 byte boundaries. This currently limits the heap size to 1 GB of RAM. I more is needed, the alignments will be moved higher. If alignment is made on 1024 bytes, the addressable space becomes 16 GB.
+There are 256 64 bit registers named r0 to r255.
+
+## Addresses
+Memory addresses are compressed to 24 bits as heap allocations are aligned on 64 byte boundaries. This currently limits the addressable memory to 1 GB of RAM. I more is needed, the alignments will be moved higher. If alignment is made on 1024 bytes, the addressable space becomes 16 GB.
 
 ### The operation layout
 
