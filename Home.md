@@ -40,10 +40,10 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
   </tr>
   <tr>
     <td>OP</td>
+    <td>G</td> 
     <td colspan=2>E2</td>
     <td colspan=2>C2</td>
     <td colspan=2>A2</td>
-    <td>G</td> 
   </tr>
   <tr>
     <td>OP</td>
