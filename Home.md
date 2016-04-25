@@ -37,8 +37,8 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
   <tr>
     <td>OP</td>
     <td colspan=3>A3</td>
-    <td colspan=3>D3</td>
-    <td colspan>G</td>
+    <td colspan=2>D2</td>
+    <td colspan=2>F2</td>
   </tr>
   <tr>
     <td>OP</td>
@@ -49,14 +49,14 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td>OP</td>
     <td>A</td> 
     <td colspan=2>B2</td>
-    <td colspan=4>D4</td>
+    <td colspan=3>D3</td>
+    <td>G</td>
   </tr>
   <tr>
     <td>OP</td>
     <td colspan>A</td>
     <td colspan=3>B3</td>
-    <td>E</td>
-    <td colspan=2>F2</td>
+    <td colspan=4>E4</td>
   </tr>
 
   <tr>
@@ -82,6 +82,14 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td>B</td>
     <td colspan=4>C4</td>
     <td>G</td>
+  </tr>
+
+  <tr>
+    <td>OP</td>
+    <td>A</td>
+    <td>B</td>
+    <td>C</td>
+    <td colspan=4>D4</td>
   </tr>
 
 
@@ -116,4 +124,3 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
-
