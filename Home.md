@@ -70,7 +70,6 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |LOAD_LOAD||Load a value into a register|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
-|CLOSURIZE| |Create a closure|
 
 
 
