@@ -97,8 +97,8 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |GOTO| |Jump to an address|
 |RETURN|void,val|Return from a subroutine|
-|IF_TRUE_GOTO| |Conditional jump if r0 is none-zero|
-|IF_FALSE_GOTO| |Conditional jump if r0 is zero|
+|IF_TRUE_GOTO|r0<br>rx |Conditional jump|
+|IF_FALSE_GOTO|r0<br>rx |Conditional jump|
 |CLOSURIZE| |Create a closure|
 
 ### The extended instruction set
