@@ -84,7 +84,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |CALL|noarg,fixarg,vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |FIXED_CALL|noarg,fixarg,vararg|Call a fixed subroutine|
 |GOTO| |Jump to an address|
-|RETURN|?? |Return from a subroutine|
+|RETURN|void,val|Return from a subroutine|
 |IF_TRUE_GOTO| |Conditional jump|
 |IF_FALSE_GOTO| |Conditional jump|
 |CLOSURIZE| |Create a closure|
@@ -95,7 +95,7 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 
 |OP prefix|OP suffix|Description|
 |---|---|---|
-|MOVE_MOVE|9 combos|Move data between registers and memory|
+|MOVE_MOVE|rrrr rrra rraa rarr rara raaa aarr aara aaaa|Move data between registers and memory|
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
