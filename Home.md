@@ -45,7 +45,7 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
 
 Depending on the operation, the operands are of mixed numbers and sizes (16 vs 8 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
 
-## The core instruction set
+### The core instruction set
 
 As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The core set defines OP codes that makes Addie turing complete or that are very commonly used. The extended set can be viewed as an optimisation detail. There is no other reason for the core/extended distinction than to make the instruction set easier to learn. Observe that there are no operations for testing on equality, larger than, less than, etc. This is because all functions and operators in Addie are polymorphic.
 
@@ -60,7 +60,10 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |IF_FALSE_GOTO| |Conditional jump|
 |CLOSURIZE| |Create a closure|
 
-## The extended instruction set
+### The extended instruction set
+
+To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation.
+
 |OP Code|Variants|Description|
 |---|---|---|
 |MOVE_MOVE|9 combos|Move data between registers and memory|
