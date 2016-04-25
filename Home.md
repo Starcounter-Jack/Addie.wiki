@@ -8,6 +8,12 @@ Bytecode instructions are fixed in size (32 bits). The OP code uses 8 bits. The 
 
 <table>
   <tr>
+    <th>0-7</td>
+    <th>8-15</td> 
+    <th>16-23</td>
+    <th>24-31</td> 
+  </tr>
+  <tr>
     <td>OP</td>
     <td>A</td> 
     <td>B</td>
