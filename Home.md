@@ -24,11 +24,11 @@ Bytecode instructions are fixed in size (32 bits). The OP code uses 8 bits. The 
 
 As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The core set defines OP codes that makes Addie turing complete or that are very commonly used. The extended set can be viewed as an optimisation detail. There is no other reason for the core/extended distinction than to make the instruction set easier to learn.
 
-|OP Code|Description|
-|---|---|
-|MOVE|Move data between registers and memory|
-|CALL|Call a subroutine|
-|GOTO|Jump to an address|
-|RETURN|Return from a subroutine|
+|OP Code|Optional variants|Description|
+|---|---|---|
+|MOVE||Move data between registers and memory|
+|CALL|vararg|Call a subroutine|
+|GOTO||Jump to an address|
+|RETURN|vararg|Return from a subroutine|
 |IF_TRUE_GOTO|Conditional jump|
 |IF_FALSE_GOTO|Conditional jump|
