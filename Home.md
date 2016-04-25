@@ -51,8 +51,8 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP Code|Variants|Description|
 |---|---|---|
-|MOVE|r->r,r->a,a->a|Move data between registers and memory|
-|LOAD|val->r|Load a value into a register|
+|MOVE|r⇒>r,r⇒a,a⇒a|Move data between registers and memory|
+|LOAD|val⇒r|Load a value into a register|
 |CALL|??|Call a subroutine using a message and two arguments|
 |GOTO| |Jump to an address|
 |RETURN|?? |Return from a subroutine|
