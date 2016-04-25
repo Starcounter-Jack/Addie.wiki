@@ -32,6 +32,14 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td colspan=2>A2</td>
     <td colspan=2>C2</td>
     <td colspan=2>E2</td>
+    <td>G</td> 
+  </tr>
+  <tr>
+    <td>OP</td>
+    <td>A</td> 
+    <td colspan=2>B2</td>
+    <td colspan=2>D2</td>
+    <td colspan=2>F2</td>
   </tr>
 </table>
 
