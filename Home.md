@@ -4,7 +4,7 @@
 
 ### The basic Bytecode instruction
 
-Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP code at hand.  
+Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand.  
 
 <table>
   <tr>
