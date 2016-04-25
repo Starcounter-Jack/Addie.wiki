@@ -78,7 +78,7 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
 
 </table>
 
-Depending on the operation, the operands are of mixed numbers and sizes (8, 16, 24, 32, 40, 48 or 56 bit). However, the operands always amount to 56 bits. 
+Depending on the operation, the operands are of mixed numbers and sizes (4, 8, 16, 24, 32, 40, 48 or 56 bit). However, the operands always amount to 56 bits. The 4 bit operands are named Al/Ah, Bl/Bh, etc.
 
 ### The core instruction set
 
