@@ -111,8 +111,19 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |LOAD_LOAD|48_8<br>32_16<br>24_24|Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
-|FIXED_CALL|noarg<br>fixarg<br>vararg|Call a fixed subroutine. This can be done is there is a guarantee of a non polymorphic implementation||IF_I_EQUAL_GOTO| |Conditional jump|
-|IF_I_LARGE_GOTO| |Conditional jump|
-|IF_I_SMALL_GOTO| |Conditional jump|
-|IF_I_ATLEAST_GOTO| |Conditional jump|
-|IF_I_ATMOST_GOTO| |Conditional jump|
+|FIXED_CALL|noarg<br>fixarg<br>vararg|Call a fixed subroutine. This can be done is there is a guarantee of a non polymorphic implementation|
+|IF_EQUAL_GOTO| |Conditional jump|
+|IF_NOT_EQUAL_GOTO| |Conditional jump|
+|IF_SMALLER_GOTO|i<br>f|Conditional jump|
+|IF_ATMOST_GOTO|i<br>f|Conditional jump|
+|IF_ATLEAST_GOTO|i<br>f|Conditional jump|
+|IF_LARGER_GOTO|i<br>f|Conditional jump|
+|INC_IF_SMALLER_GOTO|i<br>f|Conditional jump|
+|INC_IF_ATMOST_GOTO|i<br>f|Conditional jump|
+|DEC_IF_ATLEAST_GOTO|i<br>f|Conditional jump|
+|DEC_IF_LARGER_GOTO|i<br>f|Conditional jump|
+|ADD|i<br>f|Add|
+|SUB|i<br>f|Subtract|
+|MUL|i<br>f|Multiply|
+|INC|i<br>f|Increment|
+|DEC|i<br>f|Decrement|
