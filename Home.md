@@ -26,8 +26,9 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP Code|Description|
 |---|---|
-|MOVE||
-|CALL||
-|GOTO||
-|RETURN||
-|IF_TRUE_GOTO||
+|MOVE|Move data between registers and memory|
+|CALL|Call a subroutine|
+|GOTO|Jump to an address|
+|RETURN|Return from a subroutine|
+|IF_TRUE_GOTO|Conditional jump|
+|IF_FALSE_GOTO|Conditional jump|
