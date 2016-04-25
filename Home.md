@@ -6,6 +6,10 @@
 
 Bytecode instructions are fixed in size (64 bits). The cost of having 64 bit instructions is offset by the fact that there are combinatory instructions for common operation pairs such as MOVE_MOVE and CALL_IF_TRUE_GOTO.
 
+### Registers
+
+There are 256 64 bit registers named r0 to r255. Memory addresses are compressed to 24 bits as heap allocations are aligned on 64 byte boundaries. This currently limits the heap size to 1 GB of RAM. I more is needed, the alignments will be moved higher. If alignment is made on 1024 bytes, the addressable space becomes 16 GB.
+
 ### The operation layout
 
 The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand. 
