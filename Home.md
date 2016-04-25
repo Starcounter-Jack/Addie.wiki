@@ -38,3 +38,5 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |RETURN|Return from a subroutine|
 |IF_TRUE_GOTO|Conditional jump|
 |IF_FALSE_GOTO|Conditional jump|
+|CLOSURIZE|Create a closure|
+
