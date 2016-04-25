@@ -107,9 +107,9 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |CALL_IF_FALSE_GOTO| |Conditional jump|
 
 
-### Known type instruction set
+### Static function and type instruction set
 
-If data types are known, fixed operations can be performed.
+If data types and functions are statically known, fixed code operations can be performed. However, in Addie, this is not usually the case.
 
 
 |OP prefix|OP suffix|Description|
