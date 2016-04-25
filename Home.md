@@ -102,7 +102,12 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 |OP prefix|OP suffix|Description|
 |---|---|----------|
 |MOVE_MOVE|rara<br>arar<br>rarr<br>arrr<br>rrrr|Move data between registers and memory.|
-|LOAD_LOAD||Load two values into two registers|
+|LOAD_LOAD|48_8<br>32_16<br>24_24|Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
+|CALL_IF_IEQUAL_GOTO| |Conditional jump|
+|CALL_IF_ILARGE_GOTO| |Conditional jump|
+|CALL_IF_ISMALL_GOTO| |Conditional jump|
+|CALL_IF_IEQL_GOTO| |Conditional jump|
+|CALL_IF_IEQS_GOTO| |Conditional jump|
 |FIXED_CALL|noarg<br>fixarg<br>vararg|Call a fixed subroutine. This can be done is there is a guarantee of a non polymorphic implementation|
