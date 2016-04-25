@@ -11,7 +11,7 @@ Bytecode instructions are fixed in size (64 bits). The cost of having 64 bit ins
 There are 32 general purpose 64 bit registers named r0 to r31. The register r0 is used to store return values. In addition, there are a few fixed purpose registers.
 
 ### Addresses
-Memory addresses are compressed to 24 bits. If the currently allocated memory is less than 16 MB, this will correspond to the actual virtual memory address. If memory is larger than 16 MB, the address will be shifted an memory addresses will be aligned to larger segments.
+Memory addresses occupy 24 bits and points to slots. Each slot is 64 bytes wide.
 
 ### The operation layout
 
