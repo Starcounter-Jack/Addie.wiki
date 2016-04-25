@@ -4,7 +4,7 @@
 
 ### The basic Bytecode instruction
 
-Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand.  
+Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand.
 
 <table>
   <tr>
@@ -35,6 +35,8 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
     <td colspan=2>F2</td>
   </tr>
 </table>
+
+Depending on the operation. The 16 vs 8 bit operands can be mixed. Such that an operation uses the combination OP+A+B+C+D2+F2 or OP+A+B2+D2+F+G
 
 ## The core instruction set
 
