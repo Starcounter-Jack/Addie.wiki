@@ -4,7 +4,7 @@
 
 ### Bytecode
 
-Bytecode instructions are fixed in size. They are 32 bits wide. The OP code is one byte in size.  
+Bytecode instructions are fixed in size (32 bits). The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP code at hand.  
 
 <table>
   <tr>
