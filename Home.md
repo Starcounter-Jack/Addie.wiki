@@ -8,7 +8,7 @@ Bytecode instructions are fixed in size (64 bits). The cost of having 64 bit ins
 
 ### Registers
 
-There are 32 64 bit registers named r0 to r32.
+There are 32 general purpose 64 bit registers named r0 to r31. The register r0 is used to store return values. In addition, there are a few fixed purpose registers.
 
 ### Addresses
 Memory addresses are compressed to 24 bits as heap allocations are aligned on 64 byte boundaries. This currently limits the addressable memory to 1 GB of RAM. I more is needed, the alignments will be moved higher. If alignment is made on 1024 bytes, the addressable space becomes 16 GB.
