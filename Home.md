@@ -36,7 +36,7 @@ Bytecode instructions are fixed in size (64 bits). The OP code uses 8 bits. The 
   </tr>
 </table>
 
-Depending on the operation. The 16 vs 8 bit operands can be mixed. Such that an operation uses the combination OP+A+B+C+D2+F2 or OP+A+B2+D2+F+G
+Depending on the operation, the operands are of mixed numbers and sizes (16 vs 8 bit). However, the operands always amount to 56 bits. For example, OP1 and OP2 could have the layouts OP1+A+B+C+D2+F2 and OP2+A+B2+D2+F+G.
 
 ## The core instruction set
 
