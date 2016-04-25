@@ -79,7 +79,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|MOVE|rr<br>ra<br>aa|Move data between registers and memory|
+|MOVE|rr<br>ra<br>ar<br>aa|Move data between registers and memory|
 |LOAD||Load a value into a register|
 |CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |GOTO| |Jump to an address|
@@ -94,7 +94,7 @@ To make efficient use of the 64 bit instruction set, common combinations are bak
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|MOVE_MOVE|rrrr<br>rrra<br>rraa<br>rara|Move data between registers and memory. The register specifier occupies 1 byte each and the address occupies 32 bits|
+|MOVE_MOVE|rrrr<br>rrra<br>rrar<br>rraa<br>rara<br>arar|Move data between registers and memory. The register specifier occupies 1 byte each and the address occupies 32 bits|
 |LOAD_LOAD||Load two values into two registers|
 |CALL_IF_TRUE_GOTO| |Conditional jump|
 |CALL_IF_FALSE_GOTO| |Conditional jump|
