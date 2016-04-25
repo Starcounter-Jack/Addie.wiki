@@ -19,14 +19,14 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
 
 <table>
   <tr>
-    <th>56-63</td> 
-    <th>48-55</td> 
-    <th>40-47</td> 
-    <th>32-39</td> 
-    <th>24-31</td> 
-    <th>16-23</td>
-    <th>8-15</td> 
-    <th>0-7</td>
+    <th>63-56</td> 
+    <th>55-48</td> 
+    <th>47-40</td> 
+    <th>39-32</td> 
+    <th>31-24</td> 
+    <th>23-16</td>
+    <th>15-8</td> 
+    <th>7-0</td>
   </tr>
   <tr>
     <td>A</td> 
