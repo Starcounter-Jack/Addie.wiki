@@ -30,6 +30,7 @@ The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP
   </tr>
   <tr>
     <td colspan=3>A3</td> 
+    <td>OP</td>
   </tr>
 
 </table>
