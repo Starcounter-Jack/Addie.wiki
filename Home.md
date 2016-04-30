@@ -4,14 +4,7 @@ Addie is an interpreted language for maximum portability. To be fast and efficie
 
 ### Our fixed size bytecode instruction
 
-Bytecode instructions are fixed in size (64 bits). The cost of having 64 bit instructions is offset by the fact that there are combinatory instructions for common operational sequences such as CALL_IF_TRUE_GOTO and MOVE_MOVE.
-
-### Registers
-
-There are 32 general purpose 64 bit registers named r0 to r31. The register r0 is used to store return values. In addition, there are a few fixed purpose registers.
-
-### Addresses
-Memory addresses occupy 24 bits and points to slots. Each slot is 64 bytes wide.
+Bytecode instructions are fixed in size (32 bits).
 
 ### The operation layout
 
@@ -19,62 +12,22 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
 
 <table>
   <tr>
-    <th>63-56</td> 
-    <th>55-48</td> 
-    <th>47-40</td> 
-    <th>39-32</td> 
     <th>31-24</td> 
     <th>23-16</td>
     <th>15-8</td> 
     <th>7-0</td>
   </tr>
   <tr>
-    <td>A</td> 
-    <td>B</td> 
     <td>C</td> 
-    <td>D</td> 
-    <td>E</td> 
-    <td>F</td> 
-    <td>G</td>
+    <td>B</td> 
+    <td>A</td>
     <td>OP</td>
   </tr>
   <tr>
-    <td colspan=2>A2</td>
-    <td colspan=2>C2</td>
-    <td colspan=2>D2</td>
-    <td>G</td> 
+    <td colspan=2>B2</td>
+    <td>A</td> 
     <td>OP</td>
   </tr>
-  <tr>
-    <td colspan=3>A3</td>
-    <td colspan=2>D2</td> 
-    <td colspan=2>F2</td> 
-    <td>OP</td>
-  </tr>
-
-  <tr>
-    <td colspan=4>A4</td>
-    <td colspan=3>E3</td>
-    <td>OP</td>
-  </tr>
-  <tr>
-    <td colspan=5>A5</td>
-    <td colspan=2>F2</td>
-    <td>OP</td>
-  </tr>
-  <tr>
-    <td colspan=6>A6</td>
-    <td colspan>G</td>
-    <td>OP</td>
-  </tr>
-  <tr>
-    <td colspan=7>A7</td>
-    <td>OP</td>
-  </tr>
-
-  
-
-
 
 </table>
 
