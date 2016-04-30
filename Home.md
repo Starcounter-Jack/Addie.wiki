@@ -41,7 +41,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|load-const|Load a value into a register|
+|load-const|Load a value into a register. The value is the constant index of the frame constants given by A2 and the register is in C|
 |CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |GOTO| |Jump to an address|
 |RETURN|void,val|Return from a subroutine|
