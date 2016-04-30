@@ -31,15 +31,12 @@ The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP
 
 </table>
 
-Depending on the operation, the operands are of mixed numbers and sizes (4, 8, 16, 24, 32, 40, 48 or 56 bit). However, the operands always amount to 56 bits. The 4 bit operands are named Al/Ah, Bl/Bh, etc.
-
 ### The core instruction set
 
 As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|MOVE|rr<br>ra<br>ar<br>aa|Move data between registers and memory|
 |LOAD||Load a value into a register|
 |CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |GOTO| |Jump to an address|
@@ -48,38 +45,3 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 |IF_FALSE_GOTO|r0<br>rx |Conditional jump|
 |CLOSURIZE| |Create a closure|
 
-### The extended instruction set
-
-To make efficient use of the 64 bit instruction set, common combinations are baked into a single operation. Also, if data types are known, fixed operations can be performed.
-
-|OP prefix|OP suffix|Description|
-|---|---|----------|
-|MOVE_MOVE|rara<br>arar<br>rarr<br>arrr<br>rrrr|Move data between registers and memory.|
-|LOAD_LOAD|48_8<br>32_16<br>24_24|Load two values into two registers|
-|CALL_IF_TRUE_GOTO| |Conditional jump|
-|CALL_IF_FALSE_GOTO| |Conditional jump|
-
-
-### Static function and type instruction set
-
-If data types and functions are statically known, fixed code operations can be performed. However, in Addie, this is not usually the case.
-
-
-|OP prefix|OP suffix|Description|
-|---|---|----------|
-|FIXED_CALL|noarg<br>fixarg<br>vararg|Call a fixed subroutine. This can be done is there is a guarantee of a non polymorphic implementation|
-|IF_EQUAL_GOTO| |Conditional jump|
-|IF_NOT_EQUAL_GOTO| |Conditional jump|
-|IF_SMALLER_GOTO|i<br>f|Conditional jump|
-|IF_ATMOST_GOTO|i<br>f|Conditional jump|
-|IF_ATLEAST_GOTO|i<br>f|Conditional jump|
-|IF_LARGER_GOTO|i<br>f|Conditional jump|
-|INC_IF_SMALLER_GOTO|i<br>f|Conditional jump|
-|INC_IF_ATMOST_GOTO|i<br>f|Conditional jump|
-|DEC_IF_ATLEAST_GOTO|i<br>f|Conditional jump|
-|DEC_IF_LARGER_GOTO|i<br>f|Conditional jump|
-|ADD|i<br>f|Add|
-|SUB|i<br>f|Subtract|
-|MUL|i<br>f|Multiply|
-|INC|i<br>f|Increment|
-|DEC|i<br>f|Decrement|
