@@ -8,7 +8,7 @@ Bytecode instructions are fixed in size (32 bits).
 
 ### The operation layout
 
-The OP code uses 8 bits. The structure of the remaining 56 bits depend on the OP code at hand. 
+The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP code at hand. 
 
 <table>
   <tr>
