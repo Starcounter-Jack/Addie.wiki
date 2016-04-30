@@ -24,13 +24,12 @@ The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP
     <td>OP</td>
   </tr>
   <tr>
-    <td>A</td> 
-    <td colspan=2>B2</td>
+    <td colspan=2>A2</td> 
+    <td>C</td>
     <td>OP</td>
   </tr>
   <tr>
-    <td>A</td> 
-    <td colspan=3>B3</td>
+    <td colspan=3>A3</td> 
   </tr>
 
 </table>
