@@ -41,11 +41,11 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|load-const|Load a value into a register. The value is the constant index of the frame constants given by A2 and the register is in C|
-|CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
-|GOTO| |Jump to an address|
-|RETURN|void,val|Return from a subroutine|
-|IF_TRUE_GOTO|r0<br>rx |Conditional jump|
-|IF_FALSE_GOTO|r0<br>rx |Conditional jump|
-|CLOSURIZE| |Create a closure|
+|load-const| |Load a value into a register. The value is the constant index of the frame constants given by A2 and the register is in C|
+|call|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments). The registers with the |
+|goto| |Jump to an address|
+|return|void,val|Return from a subroutine|
+|if-true|r0<br>rx |Conditional jump|
+|if-false|r0<br>rx |Conditional jump|
+|closurize| |Create a closure|
 
