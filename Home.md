@@ -18,15 +18,19 @@ The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP
     <th>7-0</td>
   </tr>
   <tr>
-    <td>C</td> 
+    <td>A</td> 
     <td>B</td> 
-    <td>A</td>
+    <td>C</td>
     <td>OP</td>
   </tr>
   <tr>
+    <td>A</td> 
     <td colspan=2>B2</td>
-    <td>D</td> 
     <td>OP</td>
+  </tr>
+  <tr>
+    <td>A</td> 
+    <td colspan=3>B3</td>
   </tr>
 
 </table>
@@ -37,7 +41,7 @@ As Addie is (potentially) interpreted, we will try to use as many high level OPs
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|LOAD||Load a value into a register|
+|load-const|Load a value into a register|
 |CALL|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments)|
 |GOTO| |Jump to an address|
 |RETURN|void,val|Return from a subroutine|
