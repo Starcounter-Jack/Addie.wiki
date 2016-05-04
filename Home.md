@@ -10,7 +10,7 @@ def AllEvenPositiveNumbers
     ⏜ 
     let  ﹇ 
          CalcNextNumber ⏜
-                        fn [previous]
+                        fn-lazy [previous]
                            ⏜ 
                            let [next (+ previous 2)]
                            (cons next (CalcNextNumber next))
