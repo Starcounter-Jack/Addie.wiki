@@ -12,10 +12,12 @@ def AllEvenPositiveNumbers
                     (cons (+ previousNumber 2) (nextNumber previousNumber))
                     ⏝
          ﹈
-         (
-            (cons 0 (nextNumber 0)
-         )
+         (cons 0 (nextNumber 0)
     ⏝
 ⏝
-(take 20 AllEvenPositiveNumbers)
+(take 10 AllEvenPositiveNumbers)
+```
+Will print
+```clojure
+(0 2 4 6 8 10 12 14 16 18)
 ```
