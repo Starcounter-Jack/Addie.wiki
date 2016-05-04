@@ -7,12 +7,15 @@ Addie is a modern functional Clojure style Lisp. We built it to be simple to emb
 def AllEvenPositiveNumbers
     ⏜ 
     let  ﹇ 
-         nextNumber ⏜
-                    fn [previousNumber] 
-                    (cons (+ previousNumber 2) (nextNumber previousNumber))
-                    ⏝
+         CalcNextNumber ⏜
+                        fn [previous]
+                           ⏜ 
+                           let [next (+ previous 2)]
+                           (cons next (CalcNextNumber next))
+                           ⏝
+                        ⏝
          ﹈
-         (cons 0 (nextNumber 0)
+         (cons 0 (CalcNextNumber 0))
     ⏝
 ⏝
 (take 10 AllEvenPositiveNumbers)
