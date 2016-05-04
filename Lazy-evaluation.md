@@ -19,7 +19,7 @@ def AllEvenPositiveNumbers
 ⏝
 (take 10 AllEvenPositiveNumbers)
 ```
-Will print
+Will evaluate to
 ```clojure
 (0 2 4 6 8 10 12 14 16 18)
 ```
