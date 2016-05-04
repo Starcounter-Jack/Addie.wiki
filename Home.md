@@ -17,7 +17,5 @@ def AllEvenPositiveNumbers
          )
     ⏝
 ⏝
-```
-
 (take 20 AllEvenPositiveNumbers)
 ```
