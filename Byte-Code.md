@@ -41,9 +41,14 @@ As Addie is interpreted, we will try to use as many high level OPs as possible. 
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
-|load-const| |Load a value into a register. The value is the constant index of the frame constants given by A2 and the register is in C|
 |call|noarg<br>fixarg<br>vararg|Call a subroutine. The first operand is the return register. The second is the function to call. The following registers are the arguments.|
-|s-call|noarg<br>fixarg<br>vararg|Call a subroutine. Merges a deref and a call operation. Works like call, but with the second operand being an unresolved symbol.|
 |deref| |Translate a unresolved symbol to a value|
 |ret||Return from a subroutine|
 |jmp-if-true|r0<br>rx |Conditional jump|
+
+
+### The extended instruction set
+
+|OP prefix|OP suffix|Description|
+|---|---|----------|
+|s-call|noarg<br>fixarg<br>vararg|Call a subroutine. Merges a deref and a call operation. Works like call, but with the second operand being an unresolved symbol.|
