@@ -2,14 +2,12 @@
 ### Example
 
 ```clojure
-⏜
-defn NextEvenNumber [previous]
-   (cons (+ previous 2) (NextEvenNumber (+ previous 2)))
-⏝
-⏜
-def AllEvenPositiveNumbers
-   (cons 0 (NextEvenNumber 0))
-⏝
+(defn NextEvenNumber [previous]
+   (cons (+ previous 2) (NextEvenNumber (+ previous 2))))
+
+(def AllEvenPositiveNumbers
+   (cons 0 (NextEvenNumber 0)))
+
 (take 10 AllEvenPositiveNumbers)
 ```
 Will evaluate to
