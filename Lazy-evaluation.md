@@ -3,12 +3,12 @@
 
 ```clojure
 ⏜
-defn CalcNextNumber [previous]
-   (cons (+ previous 2) (CalcNextNumber (+ previous 2)))
+defn NextEvenNumber [previous]
+   (cons (+ previous 2) (NextEvenNumber (+ previous 2)))
 ⏝
 ⏜
 def AllEvenPositiveNumbers
-   (cons 0 (CalcNextNumber 0))
+   (cons 0 (NextEvenNumber 0))
 ⏝
 (take 10 AllEvenPositiveNumbers)
 ```
