@@ -37,14 +37,13 @@ The OP code uses 8 bits. The structure of the remaining 24 bits depend on the OP
 
 ### The core instruction set
 
-As Addie is (potentially) interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
+As Addie is interpreted, we will try to use as many high level OPs as possible. To make comprehension simpler, we divide the OP codes into the core set and the extended set. The OP prefix and OP suffix are for mnemonics only, the two are baked together into a single byte.
 
 |OP prefix|OP suffix|Description|
 |---|---|----------|
 |load-const| |Load a value into a register. The value is the constant index of the frame constants given by A2 and the register is in C|
-|call|noarg<br>fixarg<br>vararg|Call a subroutine (by polymorphic combination or message and arguments). The registers with the |
-|goto| |Jump to an address|
-|return|void,val|Return from a subroutine|
-|if-true|r0<br>rx |Conditional jump|
-|if-false|r0<br>rx |Conditional jump|
-|closurize| |Create a closure|
+|call|noarg<br>fixarg<br>vararg|Call a subroutine. The first operand is the return register. The second is the function to call. The following registers are the arguments.|
+|s-call|noarg<br>fixarg<br>vararg|Call a subroutine. Merges a deref and a call operation. Works like call, but with the second operand being an unresolved symbol.|
+|deref| |Translate a unresolved symbol to a value|
+|ret||Return from a subroutine|
+|jmp-if-true|r0<br>rx |Conditional jump|
